@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 1770px;
+  padding: 0 15px;
+  margin: 0 auto;
+  outline: transparent;
+}
+.logo {
+  font-family: "Exo 2", sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  position: super;
+  color: #779611;
+}
+.header-list {
+  display: flex;
+  gap: 80;
+}
+.header-link {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #707070;
+  padding: 80px;
+}
+.header-container {
+  display: flex;
+  align-items: center;
+}
+.header {
+  padding: 41px 0;
+  border-bottom: 2px solid #779611;
+  margin-bottom: 50px;
+}
+
+second lesson 
+.header {
+}
+.shops-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.shops-img {
+  display: block;
+  width: 560px;
+}
+.shops-title {
+  font-family: "Exo 2";
+  font-weight: 600;
+
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #779611;
+  margin-bottom: 35px;
+  margin-right: 60px;
+  margin-bottom: 15px;
+}
+.shops-prise {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.shop-name {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #779611;
+}
+.shops-paragraph {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 50px;
+}
+.footer {
+  padding: 60px 0;
+  border-top: 2px solid #779611;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+}
+.footer-link {
+  color: #000;
+  margin-bottom: 20px;
+  font-family: "Montserrat";
+  font-weight: 400;
+
+  font-size: 20px;
+
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.hero-title{
+    color: #779611;
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-bottom: 50px;
+}
+.hero-text{
+margin-bottom: 50px;
+font-family: 'Montserrat';
+font-weight: 400;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.hero-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 400px;
+}
+.hero-btn{
+border-radius: 40px;
+padding-top: 18px;
+padding-right: 70px;
+padding-bottom: 18px;
+padding-left: 70px;
+background-color: #779611;
+font-family: "Montserrat";
+font-weight: 400;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #F9F9F9;
+border-color: transparent;
+}
